@@ -73,7 +73,7 @@ Este projeto tem como objetivo coletar, consolidar e salvar cotações em tempo 
 4. **Rodar a coleta consolidada (exemplo com salvamento a cada 60s):**
 
    ```bash
-   python GetPrices_loop_save.py
+   python GetPrices.py
    ```
 
 ---
