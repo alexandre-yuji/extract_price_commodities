@@ -36,7 +36,7 @@ if __name__ == "__main__":
         df = pd.concat([df_btc, df_comm], ignore_index=True)
 
         # Salva no banco (append)
-        df.to_sql("cotacoes", engine, if_exists="append", index=False)
+        df.to_sql("bronze_cotacoes", engine, if_exists="append", index=False)
 
         print("✅ Cotações inseridas no banco com sucesso!")
 
